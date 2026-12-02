@@ -11,7 +11,7 @@ Use this skill when a Windows workflow needs a secret briefly but repeatedly, es
 
 When implementing this workflow in a Rust project, use native Windows APIs through the `windows` crate. Do not spawn PowerShell, `icacls.exe`, `schtasks.exe` or other Windows utilities to perform operations available through those APIs. This applies to encryption, ACLs, identity lookup, task registration, inspection and cleanup — not just secret storage.
 
-Inspect the project's existing Windows bindings and dependency policy first. Reuse its pinned version and enable only the required features. This guidance does not authorize dependency upgrades.
+Inspect the project's existing Windows bindings and dependency policy first. Reuse its pinned version and enable only the required features.
 
 | Operation in Rust | Implementation |
 | --- | --- |
@@ -96,5 +96,4 @@ A security-product block is not a reason to add exclusions or hide the same oper
 
 - Do not put secret values in chat, tool output, logs, scripts, repositories, or scheduled-task arguments.
 - Do not use a broad recursive delete. Validate the exact temporary file path before removal.
-- Do not modify media, source, or repository files when the request is only to stage a credential.
 - Treat exported task XML as diagnostic input. It may be missing `StartWhenAvailable`, `DeleteExpiredTaskAfter`, or a required trigger boundary and is not automatically a correct template.

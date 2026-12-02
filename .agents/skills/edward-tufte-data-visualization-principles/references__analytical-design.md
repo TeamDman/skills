@@ -1,6 +1,6 @@
 # Analytical Design, Sparklines, and Layering
 
-Extends `tufte-principles.md` with material from *Envisioning Information* (1990), *Visual Explanations* (1997), and *Beautiful Evidence* (2006).
+Extends `references__tufte-principles.md` with material from *Envisioning Information* (1990), *Visual Explanations* (1997), and *Beautiful Evidence* (2006).
 
 ---
 
@@ -152,7 +152,7 @@ From *Visual Explanations*. Causality is hard to visualize because it requires s
 
 ## Quick Reference: Extended Tufte Test
 
-After applying the standard 7-question test in `tufte-principles.md`, add:
+After applying the standard 7-question test in `references__tufte-principles.md`, add:
 
 8. **Comparison:** Does the graphic answer "compared to what?"
 9. **Causality:** Is the mechanism or explanation visible, not just the pattern?

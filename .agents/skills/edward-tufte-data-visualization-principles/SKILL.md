@@ -1,5 +1,5 @@
 ---
-name: tufte-viz
+name: edward-tufte-data-visualization-principles
 description: |
   Ideate and critique data visualizations using Edward Tufte's principles from "The Visual Display of Quantitative Information." Use this skill when:
   (1) Designing new data visualizations or charts

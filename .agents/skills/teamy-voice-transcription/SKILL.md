@@ -11,4 +11,4 @@ Use the surrounding task and known names to infer the intended reference. For ex
 
 Before executing a command or selecting a repository based on the correction, verify the candidate exists through available tools or local discovery. Preserve suffixes and task meaning; a sound-alike alone is insufficient evidence to invent a command or choose a project.
 
-Keep literal uses of "tiny", unrelated uses of the acronym "TME", and references to other people or products when that meaning fits. If multiple plausible references remain and choosing would change the action, ask one short clarification. Correcting a name does not authorize additional actions.
+Keep literal uses of "tiny", unrelated uses of the acronym "TME", and references to other people or products when that meaning fits. If multiple plausible references remain and choosing would change the action, ask one short clarification.
