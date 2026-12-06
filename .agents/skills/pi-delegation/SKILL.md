@@ -5,7 +5,9 @@ description: Use the installed Pi (pi.dev) CLI with the teamy-command-guard exte
 
 # Pi Delegation
 
-When delegating coding or shell work to an external agent harness on this machine, use **`pi`** ([pi.dev](https://pi.dev)) with the installed command-guard extension instead of unguarded harnesses.
+Prefer your host harness's native subagent mechanism first (for example Antigravity's built-in `invoke_subagent`) so the harness stays informed and tracks delegated work cleanly rather than hiding ad-hoc worker shells in background terminals.
+
+When you specifically need to delegate coding or shell work to an **external CLI worker harness** (for example to save tokens or run an isolated worker loop), use **`pi`** ([pi.dev](https://pi.dev)) with the installed command-guard extension instead of unguarded runners like `opencode run`.
 
 ## Single Source of Truth
 
